@@ -1,0 +1,8 @@
+<--- APPS --->
+
+Gigabyte APP Center - https://www.gigabyte.com/Support/Utility/Motherboard?kw=APP+Center&p=1
+
+NVIDIA App - https://www.nvidia.com/en-eu/software/nvidia-app/
+
+Snappy Driver installer - https://sdi-tool.org/?lang=ru
+
